@@ -78,10 +78,10 @@ export default async function handler(request) {
 
   const input = [
     ...body.history.map((item) => ({
-      role: item.role === "assistant" ? "model" : "user",
-      parts: [{ text: item.text }],
+      type: item.role === "assistant" ? "model_output" : "user_input",
+      content: [{ type: "text", text: item.text }],
     })),
-    { role: "user", parts: [{ text: body.message.trim() }] },
+    { type: "user_input", content: [{ type: "text", text: body.message.trim() }] },
   ];
 
   try {
