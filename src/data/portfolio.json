@@ -1,0 +1,73 @@
+
+{
+  "profile": {
+    "name": "SANUDA DINMAL",
+    "title": "AI Chatbot Developer      IT Undergraduate",
+    "intro": "I build AI-powered conversational experiences and practical software solutions that make information more accessible and everyday tasks easier.",
+    "about": "I'm an Information Technology undergraduate at SLIIT with a strong interest in Artificial Intelligence, software development, and emerging technologies. My journey into technology has involved exploring web development, programming, embedded systems, and hands-on electronics projects. I'm particularly interested in building AI chatbots and intelligent assistants that solve real-world problems. I enjoy learning by building, experimenting with new technologies, and turning ideas into working applications.",
+    "approach": "I believe technology should solve real problems, not simply look impressive. My approach focuses on building practical, user-friendly solutions, combining AI capabilities with reliable application logic and structured information. I value continuous learning, clean implementation, responsible AI usage, and creating experiences that are useful and easy to understand.",
+    "interests": [
+      "Artificial Intelligence and Conversational AI",
+      "AI Chatbot Development",
+      "Retrieval-Augmented Generation (RAG)",
+      "Large Language Models and AI Integration",
+      "Full-Stack Web Development",
+      "Backend Development and API Design",
+      "Cybersecurity and Computer Networking",
+      "Embedded Systems and IoT",
+      "Robotics and RC Electronics",
+      "Computer Vision and Interactive Media"
+    ]
+  },
+  "skills": [
+    "Python",
+    "java",
+    "JavaScript",
+    "React",
+    "HTML",
+    "CSS",
+    "ASP.NET Core",
+    "C#",
+    "Flutter",
+    "PostgreSQL",
+    "REST API Development",
+    "Gemini API",
+    "AI Integration",
+    "Prompt Engineering",
+    "Retrieval-Augmented Generation (RAG)",
+    "Git and GitHub",
+    "Arduino development",
+    "Embedded Systems",
+    "Video Editing",
+    "Web Design"
+  ],
+  "services": [
+    {
+      "title": "AI Customer Support Chatbots",
+      "description": "AI-powered customer support assistants that answer frequently asked questions, understand customer requests, and help users find the information or support they need."
+    },
+    {
+      "title": "Website AI Assistants",
+      "description": "Interactive AI assistants that help website visitors explore products, services, business information, and website content through natural conversations."
+    },
+    {
+      "title": "Document-Based AI Chatbots",
+      "description": "RAG-powered chatbot solutions that retrieve information from business documents, PDFs, knowledge bases, and other approved sources to provide relevant answers."
+    },
+    {
+      "title": "E-commerce AI Assistants",
+      "description": "Intelligent shopping assistants that help customers discover products, compare specifications, check product information, and navigate online stores."
+    },
+    {
+      "title": "AI Business Automation",
+      "description": "Practical AI-assisted workflows that simplify repetitive business processes, organize information, and improve operational efficiency."
+    }
+  ],
+  "projects": [
+    
+  ],
+  "contact": {
+    "email": "sanudadinmal@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/sanuda-dinmal-1b5887437/"
+  }
+}
