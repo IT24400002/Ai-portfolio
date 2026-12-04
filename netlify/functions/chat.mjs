@@ -1,7 +1,7 @@
 import { GoogleGenAI } from "@google/genai";
 import portfolio from "../../src/data/portfolio.json" with { type: "json" };
 
-const MODEL = "gemini-4-hydrogen";
+const MODEL = "gemini-3.5-flash-lite";
 const MAX_MESSAGE_LENGTH = 1500;
 const MAX_HISTORY_MESSAGES = 10;
 const MAX_HISTORY_MESSAGE_LENGTH = 1500;
